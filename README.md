@@ -1,7 +1,7 @@
 # Career Guidance System
 
 A Python program that recommends jobs based on your **personality type** and **self‑rated skills**.  
-Answers 10 questions, slides a few bars, and instantly gets a career roadmap + market score.
+Answers 10 questions, slides a few bars, and instantly gets a career roadmap + market scores.
 
 
 ## Features
